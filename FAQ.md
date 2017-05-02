@@ -1,5 +1,5 @@
 ## Voici la listes des questions les plus fréquemment posées.
-
-Q. Comment supprimer un utilisateur ?
+<br>
+Q. Comment supprimer un utilisateur ? <br>
 R. Demander à un Responsable ARE.
 
